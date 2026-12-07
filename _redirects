@@ -1,0 +1,16 @@
+# Old WordPress URLs -> new site pages
+/location          /                        301
+/location/         /                        301
+/pay-online        /pay.html                301
+/pay-online/       /pay.html                301
+/q-a               /faq.html                301
+/q-a/              /faq.html                301
+/contact-us        /contact.html            301
+/contact-us/       /contact.html            301
+
+# WordPress leftovers (site no longer runs WordPress)
+/wp-admin/*        /                        301
+/wp-login.php      /                        301
+/wp-content/*      /                        301
+/feed/*            /                        301
+/feed              /                        301
