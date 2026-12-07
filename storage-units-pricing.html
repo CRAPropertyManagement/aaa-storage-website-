@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17500495758"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-17500495758');
+</script>
+<script src="tracking.js" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Storage Units &amp; Prices in Lehi | AAA Self Storage</title>
@@ -267,7 +276,7 @@
       <div class="aaa-modal__sub">Fill this out and we'll get back to you shortly.</div>
     </div>
     <div class="aaa-card">
-      <form name="availability" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" id="availabilityForm">
+      <form name="availability" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" id="availabilityForm">
         <input type="hidden" name="form-name" value="availability">
         <input type="hidden" name="unit-id" id="availUnitId" value="">
         <p style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>

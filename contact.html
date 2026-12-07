@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17500495758"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-17500495758');
+</script>
+<script src="tracking.js" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact | AAA Self Storage – Lehi, UT</title>
@@ -90,7 +99,7 @@
     <div class="soft-card">
       <h2 style="color:var(--navy);font-size:22px;margin-bottom:8px;">Send us a message</h2>
       <p style="color:var(--gray);font-size:14.5px;margin:0 0 22px;">We'll get back to you as soon as we can — usually the same business day.</p>
-      <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <form name="contact" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="contact">
         <p style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>
         <div class="form-field">
