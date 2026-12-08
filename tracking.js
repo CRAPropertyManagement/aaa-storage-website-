@@ -20,7 +20,8 @@
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
     var href = (a.getAttribute('href') || '').toLowerCase();
-    if (href.indexOf('tel:') === 0) fire(CALL_LABEL);
+    // Only the AAA line counts; the property management office line (801) is not an AAA lead
+    if (href.indexOf('tel:') === 0 && href.indexOf('18013500105') === -1) fire(CALL_LABEL);
     else if (href.indexOf('sms:') === 0) fire(TEXT_LABEL);
   }, true);
 })();
