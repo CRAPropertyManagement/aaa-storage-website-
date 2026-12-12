@@ -20,21 +20,24 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <header class="site-header">
   <div class="logo"><a href="index.html"><img src="images/logo.png" alt="AAA Self Storage Lehi" class="logo-img"></a></div>
-  <nav class="main-nav">
-    <a href="index.html" class="active">Home</a>
+  <nav class="main-nav" aria-label="Main">
+    <a href="index.html" class="active" aria-current="page">Home</a>
     <a href="storage-units-pricing.html">Units &amp; Pricing</a>
     <a href="pay.html">Pay</a>
     <a href="contact.html">Contact</a>
     <a href="faq.html">Q &amp; A</a>
   </nav>
   <a class="call-btn" href="tel:+13852331520">
-    <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
     (385) 233-1520
   </a>
 </header>
+
+<main id="main" tabindex="-1">
 
 <section class="hero">
   <div class="hero-grid">
@@ -92,7 +95,7 @@
       <p>No hidden fees, no move-in specials that vanish in month two — just a straightforward monthly price.</p>
     </div>
     <div class="door-grid">
-      <div class="door-card">
+      <div class="door-card" tabindex="0">
         <div class="icon-wrap"><svg viewBox="0 0 24 24"><path d="M12 3a2 2 0 1 1 2 2c0 1-1.5 1.2-2 2.5"/><path d="M2 16l10-6 10 6"/><path d="M3 16l1.5 4h15l1.5-4"/></svg></div>
         <div class="size">5×10</div>
         <div class="use">Walk-in closet</div>
@@ -104,7 +107,7 @@
           <div class="price">$75<span>/mo</span></div>
         </div>
       </div>
-      <div class="door-card popular">
+      <div class="door-card popular" tabindex="0">
         <div class="icon-wrap"><svg viewBox="0 0 24 24"><path d="M2 17v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5"/><path d="M2 17h20"/><path d="M6 10V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v4"/></svg></div>
         <span class="door-badge">Most rented</span>
         <div class="size">10×10</div>
@@ -117,7 +120,7 @@
           <div class="price">$100<span>/mo</span></div>
         </div>
       </div>
-      <div class="door-card">
+      <div class="door-card" tabindex="0">
         <div class="icon-wrap"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/></svg></div>
         <div class="size">10×20</div>
         <div class="use">2-bed home</div>
@@ -129,7 +132,7 @@
           <div class="price">$150<span>/mo</span></div>
         </div>
       </div>
-      <div class="door-card">
+      <div class="door-card" tabindex="0">
         <div class="icon-wrap"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><rect x="8" y="12.5" width="3" height="3"/><rect x="13" y="12.5" width="3" height="3"/></svg></div>
         <div class="size">10×25</div>
         <div class="use">3–4 bed home</div>
@@ -141,7 +144,7 @@
           <div class="price">$175<span>/mo</span></div>
         </div>
       </div>
-      <div class="door-card">
+      <div class="door-card" tabindex="0">
         <div class="icon-wrap"><svg viewBox="0 0 24 24"><path d="M4 16V12l2-4h12l2 4v4"/><path d="M4 16h16"/><circle cx="7.5" cy="16.5" r="1.5"/><circle cx="16.5" cy="16.5" r="1.5"/></svg></div>
         <div class="size">10×30</div>
         <div class="use">1.5-car garage</div>
@@ -203,6 +206,8 @@
   <p class="cta-fine">Call or text AAA Lehi at <a href="sms:+13852331520">(385) 233-1520</a> for current rates, availability, and specials.</p>
 </section>
 
+</main>
+
 <footer>
   <h3>AAA Self Storage – Lehi, UT</h3>
   <div class="addr">
@@ -210,7 +215,7 @@
     <a href="tel:+13852331520">(385) 233-1520</a> | <a href="mailto:infoAAA@managementcra.com">infoAAA@managementcra.com</a>
   </div>
   <div class="text-line">Call or text AAA Lehi at (385) 233-1520 for current rates, availability, and specials.<br>Property management questions: <a href="tel:+18013500105">(801) 350-0105</a></div>
-  <nav>
+  <nav aria-label="Footer">
     <a href="index.html">Home</a>
     <a href="storage-units-pricing.html">Units &amp; Pricing</a>
     <a href="pay.html">Pay</a>

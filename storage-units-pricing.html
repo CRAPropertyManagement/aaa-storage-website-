@@ -32,21 +32,24 @@
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <header class="site-header">
   <div class="logo"><a href="index.html"><img src="images/logo.png" alt="AAA Self Storage Lehi" class="logo-img"></a></div>
-  <nav class="main-nav">
+  <nav class="main-nav" aria-label="Main">
     <a href="index.html">Home</a>
-    <a href="storage-units-pricing.html" class="active">Units &amp; Pricing</a>
+    <a href="storage-units-pricing.html" class="active" aria-current="page">Units &amp; Pricing</a>
     <a href="pay.html">Pay</a>
     <a href="contact.html">Contact</a>
     <a href="faq.html">Q &amp; A</a>
   </nav>
   <a class="call-btn" href="tel:+13852331520">
-    <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
     (385) 233-1520
   </a>
 </header>
+
+<main id="main" tabindex="-1">
 
 <div class="pricing-hero">
   <div class="inner">
@@ -59,7 +62,7 @@
 <section class="section" style="background:var(--cream);padding-bottom:20px;">
   <div class="wrap">
     <div class="door-grid">
-      <div class="door-card">
+      <div class="door-card" tabindex="0">
         <div class="icon-wrap"><svg viewBox="0 0 24 24"><path d="M12 3a2 2 0 1 1 2 2c0 1-1.5 1.2-2 2.5"/><path d="M2 16l10-6 10 6"/><path d="M3 16l1.5 4h15l1.5-4"/></svg></div>
         <div class="size">5×10</div>
         <div class="use">50 sq ft · walk-in closet</div>
@@ -71,7 +74,7 @@
           <div class="price">$75<span>/mo</span></div>
         </div>
       </div>
-      <div class="door-card popular">
+      <div class="door-card popular" tabindex="0">
         <div class="icon-wrap"><svg viewBox="0 0 24 24"><path d="M2 17v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5"/><path d="M2 17h20"/><path d="M6 10V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v4"/></svg></div>
         <span class="door-badge">Most rented</span>
         <div class="size">10×10</div>
@@ -84,7 +87,7 @@
           <div class="price">$100<span>/mo</span></div>
         </div>
       </div>
-      <div class="door-card">
+      <div class="door-card" tabindex="0">
         <div class="icon-wrap"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/></svg></div>
         <div class="size">10×20</div>
         <div class="use">200 sq ft · 2-bed home</div>
@@ -96,7 +99,7 @@
           <div class="price">$150<span>/mo</span></div>
         </div>
       </div>
-      <div class="door-card">
+      <div class="door-card" tabindex="0">
         <div class="icon-wrap"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><rect x="8" y="12.5" width="3" height="3"/><rect x="13" y="12.5" width="3" height="3"/></svg></div>
         <div class="size">10×25</div>
         <div class="use">250 sq ft · 3–4 bed home</div>
@@ -108,7 +111,7 @@
           <div class="price">$175<span>/mo</span></div>
         </div>
       </div>
-      <div class="door-card">
+      <div class="door-card" tabindex="0">
         <div class="icon-wrap"><svg viewBox="0 0 24 24"><path d="M4 16V12l2-4h12l2 4v4"/><path d="M4 16h16"/><circle cx="7.5" cy="16.5" r="1.5"/><circle cx="16.5" cy="16.5" r="1.5"/></svg></div>
         <div class="size">10×30</div>
         <div class="use">300 sq ft · 1.5-car garage</div>
@@ -132,88 +135,88 @@
   </div>
 
   <div class="aaa-map-container">
-    <svg class="aaa-map" id="aaaMap" viewBox="0 0 1800 1400" preserveAspectRatio="xMidYMin meet" role="img" aria-label="AAA Lehi Storage Map">
+    <svg class="aaa-map" id="aaaMap" viewBox="0 0 1800 1400" preserveAspectRatio="xMidYMin meet" role="group" aria-label="AAA Lehi storage map. Select a unit to see its details.">
       <rect x="0" y="0" width="1800" height="1400" class="aaa-bg" rx="24"></rect>
       <text x="900" y="60" text-anchor="middle" class="aaa-title">AAA Lehi Storage Map</text>
       <text x="300" y="140" class="aaa-entrance-label" text-anchor="start">← Entrance</text>
 
-      <g aria-label="A Units">
-        <g class="aaa-unit" data-unit="A1"><rect x="60" y="80" width="120" height="60" rx="12"></rect><text x="120" y="116" text-anchor="middle">A1</text></g>
-        <g class="aaa-unit" data-unit="A2"><rect x="60" y="146" width="120" height="60" rx="12"></rect><text x="120" y="182" text-anchor="middle">A2</text></g>
-        <g class="aaa-unit" data-unit="A3"><rect x="60" y="212" width="120" height="60" rx="12"></rect><text x="120" y="248" text-anchor="middle">A3</text></g>
-        <g class="aaa-unit" data-unit="A4"><rect x="60" y="278" width="120" height="60" rx="12"></rect><text x="120" y="314" text-anchor="middle">A4</text></g>
-        <g class="aaa-unit" data-unit="A5"><rect x="60" y="344" width="120" height="60" rx="12"></rect><text x="120" y="380" text-anchor="middle">A5</text></g>
-        <g class="aaa-unit" data-unit="A6"><rect x="60" y="410" width="120" height="60" rx="12"></rect><text x="120" y="446" text-anchor="middle">A6</text></g>
-        <g class="aaa-unit" data-unit="A7"><rect x="60" y="476" width="120" height="60" rx="12"></rect><text x="120" y="512" text-anchor="middle">A7</text></g>
-        <g class="aaa-unit" data-unit="A8"><rect x="60" y="542" width="120" height="60" rx="12"></rect><text x="120" y="578" text-anchor="middle">A8</text></g>
-        <g class="aaa-unit" data-unit="A9"><rect x="60" y="608" width="120" height="60" rx="12"></rect><text x="120" y="644" text-anchor="middle">A9</text></g>
-        <g class="aaa-unit" data-unit="A10"><rect x="60" y="674" width="120" height="60" rx="12"></rect><text x="120" y="710" text-anchor="middle">A10</text></g>
-        <g class="aaa-unit" data-unit="A11"><rect x="60" y="740" width="120" height="60" rx="12"></rect><text x="120" y="776" text-anchor="middle">A11</text></g>
-        <g class="aaa-unit" data-unit="A12"><rect x="60" y="806" width="120" height="60" rx="12"></rect><text x="120" y="842" text-anchor="middle">A12</text></g>
-        <g class="aaa-unit" data-unit="A13"><rect x="60" y="872" width="120" height="60" rx="12"></rect><text x="120" y="908" text-anchor="middle">A13</text></g>
-        <g class="aaa-unit" data-unit="A14"><rect x="60" y="938" width="120" height="60" rx="12"></rect><text x="120" y="974" text-anchor="middle">A14</text></g>
-        <g class="aaa-unit" data-unit="A15"><rect x="60" y="1004" width="120" height="60" rx="12"></rect><text x="120" y="1040" text-anchor="middle">A15</text></g>
-        <g class="aaa-unit" data-unit="A16"><rect x="60" y="1070" width="120" height="60" rx="12"></rect><text x="120" y="1106" text-anchor="middle">A16</text></g>
-        <g class="aaa-unit" data-unit="A18"><rect x="60" y="1142" width="90" height="45" rx="10"></rect><text x="105" y="1170" text-anchor="middle">A18</text></g>
-        <g class="aaa-unit" data-unit="A17"><rect x="155" y="1142" width="90" height="45" rx="10"></rect><text x="200" y="1170" text-anchor="middle">A17</text></g>
-        <g class="aaa-unit" data-unit="A19"><rect x="60" y="1240" width="90" height="45" rx="10"></rect><text x="105" y="1268" text-anchor="middle">A19</text></g>
-        <g class="aaa-unit" data-unit="A20"><rect x="155" y="1240" width="90" height="45" rx="10"></rect><text x="200" y="1268" text-anchor="middle">A20</text></g>
+      <g role="group" aria-label="A Units">
+        <g class="aaa-unit" data-unit="A1" role="button" tabindex="0" aria-label="Unit A1, view details"><rect x="60" y="80" width="120" height="60" rx="12"></rect><text x="120" y="116" text-anchor="middle">A1</text></g>
+        <g class="aaa-unit" data-unit="A2" role="button" tabindex="0" aria-label="Unit A2, view details"><rect x="60" y="146" width="120" height="60" rx="12"></rect><text x="120" y="182" text-anchor="middle">A2</text></g>
+        <g class="aaa-unit" data-unit="A3" role="button" tabindex="0" aria-label="Unit A3, view details"><rect x="60" y="212" width="120" height="60" rx="12"></rect><text x="120" y="248" text-anchor="middle">A3</text></g>
+        <g class="aaa-unit" data-unit="A4" role="button" tabindex="0" aria-label="Unit A4, view details"><rect x="60" y="278" width="120" height="60" rx="12"></rect><text x="120" y="314" text-anchor="middle">A4</text></g>
+        <g class="aaa-unit" data-unit="A5" role="button" tabindex="0" aria-label="Unit A5, view details"><rect x="60" y="344" width="120" height="60" rx="12"></rect><text x="120" y="380" text-anchor="middle">A5</text></g>
+        <g class="aaa-unit" data-unit="A6" role="button" tabindex="0" aria-label="Unit A6, view details"><rect x="60" y="410" width="120" height="60" rx="12"></rect><text x="120" y="446" text-anchor="middle">A6</text></g>
+        <g class="aaa-unit" data-unit="A7" role="button" tabindex="0" aria-label="Unit A7, view details"><rect x="60" y="476" width="120" height="60" rx="12"></rect><text x="120" y="512" text-anchor="middle">A7</text></g>
+        <g class="aaa-unit" data-unit="A8" role="button" tabindex="0" aria-label="Unit A8, view details"><rect x="60" y="542" width="120" height="60" rx="12"></rect><text x="120" y="578" text-anchor="middle">A8</text></g>
+        <g class="aaa-unit" data-unit="A9" role="button" tabindex="0" aria-label="Unit A9, view details"><rect x="60" y="608" width="120" height="60" rx="12"></rect><text x="120" y="644" text-anchor="middle">A9</text></g>
+        <g class="aaa-unit" data-unit="A10" role="button" tabindex="0" aria-label="Unit A10, view details"><rect x="60" y="674" width="120" height="60" rx="12"></rect><text x="120" y="710" text-anchor="middle">A10</text></g>
+        <g class="aaa-unit" data-unit="A11" role="button" tabindex="0" aria-label="Unit A11, view details"><rect x="60" y="740" width="120" height="60" rx="12"></rect><text x="120" y="776" text-anchor="middle">A11</text></g>
+        <g class="aaa-unit" data-unit="A12" role="button" tabindex="0" aria-label="Unit A12, view details"><rect x="60" y="806" width="120" height="60" rx="12"></rect><text x="120" y="842" text-anchor="middle">A12</text></g>
+        <g class="aaa-unit" data-unit="A13" role="button" tabindex="0" aria-label="Unit A13, view details"><rect x="60" y="872" width="120" height="60" rx="12"></rect><text x="120" y="908" text-anchor="middle">A13</text></g>
+        <g class="aaa-unit" data-unit="A14" role="button" tabindex="0" aria-label="Unit A14, view details"><rect x="60" y="938" width="120" height="60" rx="12"></rect><text x="120" y="974" text-anchor="middle">A14</text></g>
+        <g class="aaa-unit" data-unit="A15" role="button" tabindex="0" aria-label="Unit A15, view details"><rect x="60" y="1004" width="120" height="60" rx="12"></rect><text x="120" y="1040" text-anchor="middle">A15</text></g>
+        <g class="aaa-unit" data-unit="A16" role="button" tabindex="0" aria-label="Unit A16, view details"><rect x="60" y="1070" width="120" height="60" rx="12"></rect><text x="120" y="1106" text-anchor="middle">A16</text></g>
+        <g class="aaa-unit" data-unit="A18" role="button" tabindex="0" aria-label="Unit A18, view details"><rect x="60" y="1142" width="90" height="45" rx="10"></rect><text x="105" y="1170" text-anchor="middle">A18</text></g>
+        <g class="aaa-unit" data-unit="A17" role="button" tabindex="0" aria-label="Unit A17, view details"><rect x="155" y="1142" width="90" height="45" rx="10"></rect><text x="200" y="1170" text-anchor="middle">A17</text></g>
+        <g class="aaa-unit" data-unit="A19" role="button" tabindex="0" aria-label="Unit A19, view details"><rect x="60" y="1240" width="90" height="45" rx="10"></rect><text x="105" y="1268" text-anchor="middle">A19</text></g>
+        <g class="aaa-unit" data-unit="A20" role="button" tabindex="0" aria-label="Unit A20, view details"><rect x="155" y="1240" width="90" height="45" rx="10"></rect><text x="200" y="1268" text-anchor="middle">A20</text></g>
       </g>
 
-      <g aria-label="D Units">
-        <g class="aaa-unit" data-unit="D1"><rect x="520" y="120" width="120" height="60" rx="12"></rect><text x="580" y="156" text-anchor="middle">D1</text></g>
-        <g class="aaa-unit" data-unit="D2"><rect x="652" y="120" width="120" height="60" rx="12"></rect><text x="712" y="156" text-anchor="middle">D2</text></g>
-        <g class="aaa-unit" data-unit="D3"><rect x="784" y="120" width="120" height="60" rx="12"></rect><text x="844" y="156" text-anchor="middle">D3</text></g>
-        <g class="aaa-unit" data-unit="D4"><rect x="916" y="120" width="120" height="60" rx="12"></rect><text x="976" y="156" text-anchor="middle">D4</text></g>
-        <g class="aaa-unit" data-unit="D5"><rect x="1048" y="120" width="120" height="60" rx="12"></rect><text x="1108" y="156" text-anchor="middle">D5</text></g>
-        <g class="aaa-unit" data-unit="D6"><rect x="1180" y="120" width="120" height="60" rx="12"></rect><text x="1240" y="156" text-anchor="middle">D6</text></g>
-        <g class="aaa-unit" data-unit="D8"><rect x="1340" y="120" width="70" height="60" rx="10"></rect><text x="1375" y="156" text-anchor="middle">D8</text></g>
-        <g class="aaa-unit" data-unit="D7"><rect x="1340" y="190" width="70" height="60" rx="10"></rect><text x="1375" y="226" text-anchor="middle">D7</text></g>
+      <g role="group" aria-label="D Units">
+        <g class="aaa-unit" data-unit="D1" role="button" tabindex="0" aria-label="Unit D1, view details"><rect x="520" y="120" width="120" height="60" rx="12"></rect><text x="580" y="156" text-anchor="middle">D1</text></g>
+        <g class="aaa-unit" data-unit="D2" role="button" tabindex="0" aria-label="Unit D2, view details"><rect x="652" y="120" width="120" height="60" rx="12"></rect><text x="712" y="156" text-anchor="middle">D2</text></g>
+        <g class="aaa-unit" data-unit="D3" role="button" tabindex="0" aria-label="Unit D3, view details"><rect x="784" y="120" width="120" height="60" rx="12"></rect><text x="844" y="156" text-anchor="middle">D3</text></g>
+        <g class="aaa-unit" data-unit="D4" role="button" tabindex="0" aria-label="Unit D4, view details"><rect x="916" y="120" width="120" height="60" rx="12"></rect><text x="976" y="156" text-anchor="middle">D4</text></g>
+        <g class="aaa-unit" data-unit="D5" role="button" tabindex="0" aria-label="Unit D5, view details"><rect x="1048" y="120" width="120" height="60" rx="12"></rect><text x="1108" y="156" text-anchor="middle">D5</text></g>
+        <g class="aaa-unit" data-unit="D6" role="button" tabindex="0" aria-label="Unit D6, view details"><rect x="1180" y="120" width="120" height="60" rx="12"></rect><text x="1240" y="156" text-anchor="middle">D6</text></g>
+        <g class="aaa-unit" data-unit="D8" role="button" tabindex="0" aria-label="Unit D8, view details"><rect x="1340" y="120" width="70" height="60" rx="10"></rect><text x="1375" y="156" text-anchor="middle">D8</text></g>
+        <g class="aaa-unit" data-unit="D7" role="button" tabindex="0" aria-label="Unit D7, view details"><rect x="1340" y="190" width="70" height="60" rx="10"></rect><text x="1375" y="226" text-anchor="middle">D7</text></g>
       </g>
 
-      <g aria-label="E Units">
-        <g class="aaa-unit" data-unit="E1"><rect x="750" y="360" width="120" height="60" rx="12"></rect><text x="810" y="396" text-anchor="middle">E1</text></g>
-        <g class="aaa-unit" data-unit="E2"><rect x="750" y="436" width="120" height="60" rx="12"></rect><text x="810" y="472" text-anchor="middle">E2</text></g>
-        <g class="aaa-unit" data-unit="E3"><rect x="750" y="512" width="120" height="60" rx="12"></rect><text x="810" y="548" text-anchor="middle">E3</text></g>
-        <g class="aaa-unit" data-unit="E4"><rect x="750" y="588" width="120" height="60" rx="12"></rect><text x="810" y="624" text-anchor="middle">E4</text></g>
-        <g class="aaa-unit" data-unit="E5"><rect x="750" y="664" width="120" height="60" rx="12"></rect><text x="810" y="700" text-anchor="middle">E5</text></g>
-        <g class="aaa-unit" data-unit="E6"><rect x="750" y="740" width="120" height="60" rx="12"></rect><text x="810" y="776" text-anchor="middle">E6</text></g>
-        <g class="aaa-unit" data-unit="E7"><rect x="750" y="816" width="120" height="60" rx="12"></rect><text x="810" y="852" text-anchor="middle">E7</text></g>
-        <g class="aaa-unit" data-unit="E14"><rect x="910" y="360" width="120" height="60" rx="12"></rect><text x="970" y="396" text-anchor="middle">E14</text></g>
-        <g class="aaa-unit" data-unit="E13"><rect x="910" y="436" width="120" height="60" rx="12"></rect><text x="970" y="472" text-anchor="middle">E13</text></g>
-        <g class="aaa-unit" data-unit="E12"><rect x="910" y="512" width="120" height="60" rx="12"></rect><text x="970" y="548" text-anchor="middle">E12</text></g>
-        <g class="aaa-unit" data-unit="E11"><rect x="910" y="588" width="120" height="60" rx="12"></rect><text x="970" y="624" text-anchor="middle">E11</text></g>
-        <g class="aaa-unit" data-unit="E10"><rect x="910" y="664" width="120" height="60" rx="12"></rect><text x="970" y="700" text-anchor="middle">E10</text></g>
-        <g class="aaa-unit" data-unit="E9"><rect x="910" y="740" width="120" height="60" rx="12"></rect><text x="970" y="776" text-anchor="middle">E9</text></g>
-        <g class="aaa-unit" data-unit="E8"><rect x="910" y="816" width="120" height="60" rx="12"></rect><text x="970" y="852" text-anchor="middle">E8</text></g>
+      <g role="group" aria-label="E Units">
+        <g class="aaa-unit" data-unit="E1" role="button" tabindex="0" aria-label="Unit E1, view details"><rect x="750" y="360" width="120" height="60" rx="12"></rect><text x="810" y="396" text-anchor="middle">E1</text></g>
+        <g class="aaa-unit" data-unit="E2" role="button" tabindex="0" aria-label="Unit E2, view details"><rect x="750" y="436" width="120" height="60" rx="12"></rect><text x="810" y="472" text-anchor="middle">E2</text></g>
+        <g class="aaa-unit" data-unit="E3" role="button" tabindex="0" aria-label="Unit E3, view details"><rect x="750" y="512" width="120" height="60" rx="12"></rect><text x="810" y="548" text-anchor="middle">E3</text></g>
+        <g class="aaa-unit" data-unit="E4" role="button" tabindex="0" aria-label="Unit E4, view details"><rect x="750" y="588" width="120" height="60" rx="12"></rect><text x="810" y="624" text-anchor="middle">E4</text></g>
+        <g class="aaa-unit" data-unit="E5" role="button" tabindex="0" aria-label="Unit E5, view details"><rect x="750" y="664" width="120" height="60" rx="12"></rect><text x="810" y="700" text-anchor="middle">E5</text></g>
+        <g class="aaa-unit" data-unit="E6" role="button" tabindex="0" aria-label="Unit E6, view details"><rect x="750" y="740" width="120" height="60" rx="12"></rect><text x="810" y="776" text-anchor="middle">E6</text></g>
+        <g class="aaa-unit" data-unit="E7" role="button" tabindex="0" aria-label="Unit E7, view details"><rect x="750" y="816" width="120" height="60" rx="12"></rect><text x="810" y="852" text-anchor="middle">E7</text></g>
+        <g class="aaa-unit" data-unit="E14" role="button" tabindex="0" aria-label="Unit E14, view details"><rect x="910" y="360" width="120" height="60" rx="12"></rect><text x="970" y="396" text-anchor="middle">E14</text></g>
+        <g class="aaa-unit" data-unit="E13" role="button" tabindex="0" aria-label="Unit E13, view details"><rect x="910" y="436" width="120" height="60" rx="12"></rect><text x="970" y="472" text-anchor="middle">E13</text></g>
+        <g class="aaa-unit" data-unit="E12" role="button" tabindex="0" aria-label="Unit E12, view details"><rect x="910" y="512" width="120" height="60" rx="12"></rect><text x="970" y="548" text-anchor="middle">E12</text></g>
+        <g class="aaa-unit" data-unit="E11" role="button" tabindex="0" aria-label="Unit E11, view details"><rect x="910" y="588" width="120" height="60" rx="12"></rect><text x="970" y="624" text-anchor="middle">E11</text></g>
+        <g class="aaa-unit" data-unit="E10" role="button" tabindex="0" aria-label="Unit E10, view details"><rect x="910" y="664" width="120" height="60" rx="12"></rect><text x="970" y="700" text-anchor="middle">E10</text></g>
+        <g class="aaa-unit" data-unit="E9" role="button" tabindex="0" aria-label="Unit E9, view details"><rect x="910" y="740" width="120" height="60" rx="12"></rect><text x="970" y="776" text-anchor="middle">E9</text></g>
+        <g class="aaa-unit" data-unit="E8" role="button" tabindex="0" aria-label="Unit E8, view details"><rect x="910" y="816" width="120" height="60" rx="12"></rect><text x="970" y="852" text-anchor="middle">E8</text></g>
       </g>
 
-      <g aria-label="C Units">
-        <g class="aaa-unit" data-unit="C11"><rect x="1595" y="120" width="150" height="76" rx="16"></rect><text x="1670" y="166" text-anchor="middle">C11</text></g>
-        <g class="aaa-unit" data-unit="C10"><rect x="1595" y="206" width="150" height="76" rx="16"></rect><text x="1670" y="252" text-anchor="middle">C10</text></g>
-        <g class="aaa-unit" data-unit="C9"><rect x="1595" y="292" width="150" height="76" rx="16"></rect><text x="1670" y="338" text-anchor="middle">C9</text></g>
-        <g class="aaa-unit" data-unit="C8"><rect x="1595" y="378" width="150" height="76" rx="16"></rect><text x="1670" y="424" text-anchor="middle">C8</text></g>
-        <g class="aaa-unit" data-unit="C7"><rect x="1595" y="464" width="150" height="76" rx="16"></rect><text x="1670" y="510" text-anchor="middle">C7</text></g>
-        <g class="aaa-unit" data-unit="C6"><rect x="1595" y="550" width="150" height="76" rx="16"></rect><text x="1670" y="596" text-anchor="middle">C6</text></g>
-        <g class="aaa-unit" data-unit="C5"><rect x="1595" y="636" width="150" height="76" rx="16"></rect><text x="1670" y="682" text-anchor="middle">C5</text></g>
-        <g class="aaa-unit" data-unit="C4"><rect x="1595" y="722" width="150" height="76" rx="16"></rect><text x="1670" y="768" text-anchor="middle">C4</text></g>
-        <g class="aaa-unit" data-unit="C3"><rect x="1595" y="808" width="150" height="76" rx="16"></rect><text x="1670" y="854" text-anchor="middle">C3</text></g>
-        <g class="aaa-unit" data-unit="C2"><rect x="1595" y="894" width="150" height="76" rx="16"></rect><text x="1670" y="940" text-anchor="middle">C2</text></g>
-        <g class="aaa-unit" data-unit="C1"><rect x="1595" y="980" width="150" height="76" rx="16"></rect><text x="1670" y="1026" text-anchor="middle">C1</text></g>
+      <g role="group" aria-label="C Units">
+        <g class="aaa-unit" data-unit="C11" role="button" tabindex="0" aria-label="Unit C11, view details"><rect x="1595" y="120" width="150" height="76" rx="16"></rect><text x="1670" y="166" text-anchor="middle">C11</text></g>
+        <g class="aaa-unit" data-unit="C10" role="button" tabindex="0" aria-label="Unit C10, view details"><rect x="1595" y="206" width="150" height="76" rx="16"></rect><text x="1670" y="252" text-anchor="middle">C10</text></g>
+        <g class="aaa-unit" data-unit="C9" role="button" tabindex="0" aria-label="Unit C9, view details"><rect x="1595" y="292" width="150" height="76" rx="16"></rect><text x="1670" y="338" text-anchor="middle">C9</text></g>
+        <g class="aaa-unit" data-unit="C8" role="button" tabindex="0" aria-label="Unit C8, view details"><rect x="1595" y="378" width="150" height="76" rx="16"></rect><text x="1670" y="424" text-anchor="middle">C8</text></g>
+        <g class="aaa-unit" data-unit="C7" role="button" tabindex="0" aria-label="Unit C7, view details"><rect x="1595" y="464" width="150" height="76" rx="16"></rect><text x="1670" y="510" text-anchor="middle">C7</text></g>
+        <g class="aaa-unit" data-unit="C6" role="button" tabindex="0" aria-label="Unit C6, view details"><rect x="1595" y="550" width="150" height="76" rx="16"></rect><text x="1670" y="596" text-anchor="middle">C6</text></g>
+        <g class="aaa-unit" data-unit="C5" role="button" tabindex="0" aria-label="Unit C5, view details"><rect x="1595" y="636" width="150" height="76" rx="16"></rect><text x="1670" y="682" text-anchor="middle">C5</text></g>
+        <g class="aaa-unit" data-unit="C4" role="button" tabindex="0" aria-label="Unit C4, view details"><rect x="1595" y="722" width="150" height="76" rx="16"></rect><text x="1670" y="768" text-anchor="middle">C4</text></g>
+        <g class="aaa-unit" data-unit="C3" role="button" tabindex="0" aria-label="Unit C3, view details"><rect x="1595" y="808" width="150" height="76" rx="16"></rect><text x="1670" y="854" text-anchor="middle">C3</text></g>
+        <g class="aaa-unit" data-unit="C2" role="button" tabindex="0" aria-label="Unit C2, view details"><rect x="1595" y="894" width="150" height="76" rx="16"></rect><text x="1670" y="940" text-anchor="middle">C2</text></g>
+        <g class="aaa-unit" data-unit="C1" role="button" tabindex="0" aria-label="Unit C1, view details"><rect x="1595" y="980" width="150" height="76" rx="16"></rect><text x="1670" y="1026" text-anchor="middle">C1</text></g>
       </g>
 
-      <g aria-label="B Units">
-        <g class="aaa-unit" data-unit="B1"><rect x="320" y="1220" width="120" height="60" rx="12"></rect><text x="380" y="1256" text-anchor="middle">B1</text></g>
-        <g class="aaa-unit" data-unit="B2"><rect x="450" y="1220" width="120" height="60" rx="12"></rect><text x="510" y="1256" text-anchor="middle">B2</text></g>
-        <g class="aaa-unit" data-unit="B3"><rect x="580" y="1220" width="120" height="60" rx="12"></rect><text x="640" y="1256" text-anchor="middle">B3</text></g>
-        <g class="aaa-unit" data-unit="B4"><rect x="710" y="1220" width="120" height="60" rx="12"></rect><text x="770" y="1256" text-anchor="middle">B4</text></g>
-        <g class="aaa-unit" data-unit="B5"><rect x="840" y="1220" width="120" height="60" rx="12"></rect><text x="900" y="1256" text-anchor="middle">B5</text></g>
-        <g class="aaa-unit" data-unit="B6"><rect x="970" y="1220" width="120" height="60" rx="12"></rect><text x="1030" y="1256" text-anchor="middle">B6</text></g>
-        <g class="aaa-unit" data-unit="B7"><rect x="1100" y="1220" width="120" height="60" rx="12"></rect><text x="1160" y="1256" text-anchor="middle">B7</text></g>
-        <g class="aaa-unit" data-unit="B8"><rect x="1230" y="1220" width="120" height="60" rx="12"></rect><text x="1290" y="1256" text-anchor="middle">B8</text></g>
-        <g class="aaa-unit" data-unit="B9"><rect x="1360" y="1220" width="120" height="60" rx="12"></rect><text x="1420" y="1256" text-anchor="middle">B9</text></g>
-        <g class="aaa-unit" data-unit="B10"><rect x="1490" y="1220" width="120" height="60" rx="12"></rect><text x="1550" y="1256" text-anchor="middle">B10</text></g>
-        <g class="aaa-unit" data-unit="B11"><rect x="1620" y="1220" width="120" height="60" rx="12"></rect><text x="1680" y="1256" text-anchor="middle">B11</text></g>
+      <g role="group" aria-label="B Units">
+        <g class="aaa-unit" data-unit="B1" role="button" tabindex="0" aria-label="Unit B1, view details"><rect x="320" y="1220" width="120" height="60" rx="12"></rect><text x="380" y="1256" text-anchor="middle">B1</text></g>
+        <g class="aaa-unit" data-unit="B2" role="button" tabindex="0" aria-label="Unit B2, view details"><rect x="450" y="1220" width="120" height="60" rx="12"></rect><text x="510" y="1256" text-anchor="middle">B2</text></g>
+        <g class="aaa-unit" data-unit="B3" role="button" tabindex="0" aria-label="Unit B3, view details"><rect x="580" y="1220" width="120" height="60" rx="12"></rect><text x="640" y="1256" text-anchor="middle">B3</text></g>
+        <g class="aaa-unit" data-unit="B4" role="button" tabindex="0" aria-label="Unit B4, view details"><rect x="710" y="1220" width="120" height="60" rx="12"></rect><text x="770" y="1256" text-anchor="middle">B4</text></g>
+        <g class="aaa-unit" data-unit="B5" role="button" tabindex="0" aria-label="Unit B5, view details"><rect x="840" y="1220" width="120" height="60" rx="12"></rect><text x="900" y="1256" text-anchor="middle">B5</text></g>
+        <g class="aaa-unit" data-unit="B6" role="button" tabindex="0" aria-label="Unit B6, view details"><rect x="970" y="1220" width="120" height="60" rx="12"></rect><text x="1030" y="1256" text-anchor="middle">B6</text></g>
+        <g class="aaa-unit" data-unit="B7" role="button" tabindex="0" aria-label="Unit B7, view details"><rect x="1100" y="1220" width="120" height="60" rx="12"></rect><text x="1160" y="1256" text-anchor="middle">B7</text></g>
+        <g class="aaa-unit" data-unit="B8" role="button" tabindex="0" aria-label="Unit B8, view details"><rect x="1230" y="1220" width="120" height="60" rx="12"></rect><text x="1290" y="1256" text-anchor="middle">B8</text></g>
+        <g class="aaa-unit" data-unit="B9" role="button" tabindex="0" aria-label="Unit B9, view details"><rect x="1360" y="1220" width="120" height="60" rx="12"></rect><text x="1420" y="1256" text-anchor="middle">B9</text></g>
+        <g class="aaa-unit" data-unit="B10" role="button" tabindex="0" aria-label="Unit B10, view details"><rect x="1490" y="1220" width="120" height="60" rx="12"></rect><text x="1550" y="1256" text-anchor="middle">B10</text></g>
+        <g class="aaa-unit" data-unit="B11" role="button" tabindex="0" aria-label="Unit B11, view details"><rect x="1620" y="1220" width="120" height="60" rx="12"></rect><text x="1680" y="1256" text-anchor="middle">B11</text></g>
       </g>
     </svg>
   </div>
@@ -228,6 +231,8 @@
   </div>
 </section>
 
+</main>
+
 <footer>
   <h3>AAA Self Storage – Lehi, UT</h3>
   <div class="addr">
@@ -235,7 +240,7 @@
     <a href="tel:+13852331520">(385) 233-1520</a> | <a href="mailto:infoAAA@managementcra.com">infoAAA@managementcra.com</a>
   </div>
   <div class="text-line">Call or text AAA Lehi at (385) 233-1520 for current rates, availability, and specials.<br>Property management questions: <a href="tel:+18013500105">(801) 350-0105</a></div>
-  <nav>
+  <nav aria-label="Footer">
     <a href="index.html">Home</a>
     <a href="storage-units-pricing.html">Units &amp; Pricing</a>
     <a href="pay.html">Pay</a>
@@ -394,9 +399,9 @@
   function renderGallery(images){
     currentImages = images; galleryIndex = 0;
     var html = '<div class="aaa-gallery" id="aaaGallery">';
-    images.forEach(function(src, i){ html += '<img src="' + src + '" class="' + (i === 0 ? 'is-active' : '') + '" alt="">'; });
+    images.forEach(function(src, i){ html += '<img src="' + src + '" class="' + (i === 0 ? 'is-active' : '') + '" alt="Storage unit photo ' + (i + 1) + ' of ' + images.length + '">'; });
     if (images.length > 1) {
-      html += '<div class="aaa-gbtn aaa-gbtn--prev" data-nav="-1">‹</div><div class="aaa-gbtn aaa-gbtn--next" data-nav="1">›</div>';
+      html += '<button type="button" class="aaa-gbtn aaa-gbtn--prev" data-nav="-1" aria-label="Previous photo">‹</button><button type="button" class="aaa-gbtn aaa-gbtn--next" data-nav="1" aria-label="Next photo">›</button>';
     }
     html += '</div>';
     return html;
@@ -425,9 +430,15 @@
 
     document.getElementById('aaaCard').innerHTML = cardHtml;
     document.getElementById('aaaModal').setAttribute('aria-hidden', 'false');
+    focusModal(document.getElementById('aaaModal'));
   }
 
-  function closeModal(modal){ modal.setAttribute('aria-hidden', 'true'); }
+  var lastOpener = null;
+  function focusModal(modal){ var c = modal.querySelector('.aaa-modal__close'); if (c) setTimeout(function(){ c.focus(); }, 0); }
+  function closeModal(modal){
+    modal.setAttribute('aria-hidden', 'true');
+    if (!document.querySelector('.aaa-modal[aria-hidden="false"]') && lastOpener && document.contains(lastOpener)) lastOpener.focus();
+  }
 
   function openAvailabilityModal(unitId, sizeKey){
     document.getElementById('aaaUnitLabel').textContent = unitId;
@@ -436,10 +447,14 @@
     var match = document.getElementById('size-' + sizeKey);
     if (match) match.checked = true;
     document.getElementById('aaaAvailabilityModal').setAttribute('aria-hidden', 'false');
+    focusModal(document.getElementById('aaaAvailabilityModal'));
   }
 
   document.querySelectorAll('.aaa-unit').forEach(function(unit){
-    unit.addEventListener('click', function(){ openUnitModal(unit.getAttribute('data-unit')); });
+    unit.addEventListener('click', function(){ lastOpener = unit; openUnitModal(unit.getAttribute('data-unit')); });
+    unit.addEventListener('keydown', function(e){
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); lastOpener = unit; openUnitModal(unit.getAttribute('data-unit')); }
+    });
   });
 
   document.addEventListener('click', function(e){
@@ -457,6 +472,15 @@
 
   document.addEventListener('keydown', function(e){
     if (e.key === 'Escape') document.querySelectorAll('.aaa-modal[aria-hidden="false"]').forEach(closeModal);
+    // keep Tab inside an open dialog
+    if (e.key === 'Tab') {
+      var open = document.querySelector('.aaa-modal[aria-hidden="false"] .aaa-modal__panel');
+      if (!open) return;
+      var f = Array.prototype.filter.call(open.querySelectorAll('a[href],button,input,select,textarea,[tabindex]:not([tabindex="-1"])'), function(el){ return el.offsetParent !== null; });
+      if (!f.length) return;
+      if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length-1].focus(); }
+      else if (!e.shiftKey && document.activeElement === f[f.length-1]) { e.preventDefault(); f[0].focus(); }
+    }
   });
 
   var fileInput = document.getElementById('avail-id-upload');
