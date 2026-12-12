@@ -3,12 +3,12 @@
   --blue-deep:#123A66;
   --blue-light:#EAF2FB;
   --blue-bright:#2E6FC7;
-  --accent:#E8734A;
-  --accent-dark:#CC5E38;
+  --accent:#CC481A;
+  --accent-dark:#A83B14;
   --white:#FFFFFF;
   --ink:#101828;
   --gray:#667085;
-  --gray-light:#98A2B3;
+  --gray-light:#647288;
   --border:#E4E7EC;
   --surface:#F8FAFC;
 }
@@ -239,7 +239,7 @@ footer nav a:hover{color:var(--blue);}
 .step-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:30px;text-align:center;box-shadow:0 4px 14px rgba(16,24,40,.05);}
 .step-card .icon-circle{width:50px;height:50px;border-radius:12px;background:var(--blue-light);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;}
 .step-card .icon-circle svg{width:22px;height:22px;stroke:var(--blue);fill:none;stroke-width:1.8;}
-.step-card h3{color:var(--ink);font-size:18px;margin-bottom:10px;}
+.step-card h3, .step-card h2{color:var(--ink);font-size:18px;margin-bottom:10px;}
 .step-card p{color:var(--gray);font-size:14px;line-height:1.65;margin:0 0 20px;}
 
 /* ===== Contact layout ===== */
@@ -260,7 +260,7 @@ footer nav a:hover{color:var(--blue);}
   width:100%;padding:11px 14px;border-radius:10px;border:1.5px solid var(--border);
   font-family:"Inter",sans-serif;font-size:15px;background:#fff;color:var(--ink);
 }
-.form-field input:focus, .form-field textarea:focus{outline:none;border-color:var(--blue);}
+.form-field input:focus, .form-field textarea:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue);}
 .form-field textarea{min-height:110px;resize:vertical;}
 .name-row{display:flex;gap:14px;}
 .name-row .form-field{flex:1;}
@@ -378,3 +378,18 @@ footer nav a:hover{color:var(--blue);}
   .contact-layout{grid-template-columns:1fr;}
   nav.main-nav{order:3;width:100%;justify-content:center;gap:16px;flex-wrap:wrap;}
 }
+
+/* ===== Accessibility ===== */
+.skip-link{position:absolute;left:12px;top:-60px;z-index:1000000;background:#fff;color:var(--blue-deep);padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none;box-shadow:0 4px 14px rgba(16,24,40,.2);}
+.skip-link:focus{top:12px;}
+a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible{outline:3px solid var(--blue-bright);outline-offset:3px;}
+main:focus{outline:none;}
+/* door cards: show details on keyboard focus, same as hover */
+.door-card:focus-visible .size, .door-card:focus-visible .use, .door-card:focus-visible .price{visibility:hidden;}
+.door-card:focus-visible .door-hover{opacity:1;transform:translateY(0);}
+.door-card:focus-visible .door-hover .size, .door-card:focus-visible .door-hover .price{visibility:visible;}
+/* unit map: visible keyboard focus */
+.aaa-unit:focus{outline:none;}
+.aaa-unit:focus-visible rect{opacity:1;fill:#fff;stroke:var(--accent);stroke-width:4;}
+.aaa-gbtn{border:0;font-family:inherit;line-height:1;padding:0;}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
